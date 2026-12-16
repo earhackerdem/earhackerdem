@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Saúl Pérez</h1>
-<h3 align="center">Full Stack Developer | AI Engineer</h3>
+<h3 align="center">AI Engineer | Claude Code & Harness Engineering</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=earhackerdem&label=Profile%20views&color=0e75b6&style=flat" alt="earhackerdem" />
 </p>
 
 <p align="center">
-  <em>Full Stack Developer & AI Engineer passionate about keeping up with the latest technologies. I enjoy working in teams and believe collaboration is the key to better results. Currently designing and delivering Gen AI development courses and coaching AI-assisted workflows at LIDR.co.</em>
+  <em>I'm an AI Engineer focused on making coding agents reliable enough for real teams and real clients. My main tool is Claude Code, and my specialty is harness engineering: the context, skills, subagents, hooks and evals around the model that turn "it worked once" into a repeatable process. Currently CTO & Forward Deployed Engineer at DIC Consultores. Open-source harness: <a href="https://github.com/earhackerdem/harness">earhackerdem/harness</a></em>
 </p>
 
 <h3 align="left">Connect with me:</h3>
@@ -27,28 +27,46 @@
 
 ## 💼 Experience
 
-### Full Stack Developer | AI Engineer @ LIDR.co
-_March 2025 – Present · Remote_
-- Design and deliver courses on Gen AI development strategies: Commands, Rules, Agents, and advanced Prompting techniques.
-- Guide teams from Product Definition and User Stories (Gherkin acceptance criteria) through to deployment using AI-assisted workflows.
-- Coach AI-driven component implementation from Figma designs to production code, and PR review workflows using AI tools.
-- **Skills**: Python, FastAPI, PostgreSQL, Docker, Storybook, Playwright, Claude Code, Testing, CI/CD.
+### CTO & Forward Deployed Engineer @ DIC Consultores
+_September 2026 – Present · Remote_
 
-### Full Stack Developer @ Black Bull Markets
+I lead AI engineering at DIC, an Odoo consultancy, and work forward deployed: from the client's problem to a working solution.
+
+- Built an agentic harness on Claude Code for Odoo Enterprise delivery: 40+ custom skills, specialized subagents and 20+ hooks as deterministic guardrails (500+ commits, 80+ merged PRs).
+- Designed a prototype-first delivery cycle: client request → validated prototype → configured demo → tested custom modules → Odoo.sh.
+- Applied spec-driven development with OpenSpec, user stories and Gherkin acceptance criteria.
+- Put quality gates around AI-generated code: TDD, Playwright E2E, automated review and evals for the harness itself.
+- Made it portable across Claude Code, Cursor and Antigravity, on macOS and WSL.
+
+### Full Stack Developer | AI Engineer @ LIDR.co
+_March 2025 – December 2026 · Remote_
+
+Mentored developers and advised engineering teams on AI-assisted software development, and led the content redesign of AI4Devs around Claude Code and harness engineering.
+
+- Redesigned the program's curriculum: context engineering, skills, subagents, hooks, MCP, evals and multi-repo workflows.
+- Authored live-session material for 14 modules, from spec-driven planning to adversarial code review, TDD and DevSecOps.
+- Built the Claude Code harness used to produce and maintain the program: 11 custom skills, 9 hooks, 2 subagents and automated quality gates (1,000+ commits in 3 months).
+- Designed a module on evaluating agent behavior, with repeatable evals comparing how reliably different Claude models follow project rules.
+- Taught AI-assisted workflows end to end: product definition, Gherkin acceptance criteria, Figma to code and AI-assisted PR review.
+- Companies advised: Civitatis, Deport Village, Randstad, Docline, Facephi, AddSecure.
+
+### Full Stack Developer @ BlackBull Markets
 _December 2022 – February 2025 · Zapopan, Jalisco · On-site_
+
 - Mitigated a DDoS attack and protected Salesforce data integrity by identifying malicious IP ranges and implementing blocking rules via Barracuda Firewall.
-- Refactored MySQL databases by applying normalization rules and writing migration scripts to decouple multi-purpose fields, significantly improving data consistency.
-- Bridged the gap between stakeholders and engineering by gathering KYC process requirements and writing technical User Stories in Confluence and Jira.
-- Managed file records and permissions within AWS S3 buckets to ensure client data privacy and resolve operational errors.
-- Mentored Operations staff in SQL, enabling them to autonomously handle data updates and minor troubleshooting.
-- Ensured software quality through unit and feature tests and validated complex API endpoints with Postman.
-- **Skills**: Python, FastAPI, Docker, Jira, AWS, MySQL, Postman, Testing, CI/CD.
+- Optimized the My Wallet microservice by diagnosing multi-threading bottlenecks and proposing BULK API implementations for trading account synchronization.
+- Refactored MySQL databases by applying normalization rules and writing migration scripts to decouple multi-purpose fields.
+- Gathered requirements for KYC processes and wrote technical user stories in Confluence and Jira.
+- Managed file records and permissions in AWS S3 to ensure client data privacy.
+- Mentored Operations staff in SQL so they could handle data updates autonomously.
+- Wrote unit and feature tests and validated complex API endpoints with Postman.
 
 ### Full Stack Developer @ Infosys
 _March 2021 – November 2022 · Remote_
-- Backend and Frontend development across multiple projects.
-- Worked with PostgreSQL databases and contributed to infrastructure via Microsoft Remote Desktop.
-- **Skills**: Python, FastAPI, PostgreSQL, Docker, Storybook, Playwright, Testing, CI/CD.
+
+- Backend and frontend development.
+- Support for ETL and a multitenant application.
+- PostgreSQL, Git/GitHub and Microsoft Remote Desktop.
 
 ---
 
@@ -60,7 +78,8 @@ _March 2021 – November 2022 · Remote_
 | **Frameworks** | FastAPI, Laravel, Symfony, Spring Boot, Angular, Livewire |
 | **Databases** | MySQL, PostgreSQL, SQLite, Redis |
 | **Cloud & DevOps** | AWS (S3, RDS, Secrets Manager), Docker, GitHub Actions, CI/CD |
-| **AI & Tooling** | Claude Code, Playwright, Storybook, Postman, Figma |
+| **AI Engineering** | Claude Code, Harness Engineering, AI Agents, Context Engineering, MCP, LLM Evals, Spec-Driven Development, Forward Deployed Engineering |
+| **Tooling** | Playwright, Storybook, Postman, Figma |
 | **OS** | Linux, Windows, MacOS, WSL2 |
 
 **Languages Spoken**:
@@ -71,7 +90,7 @@ _March 2021 – November 2022 · Remote_
 
 ## 🎓 Education
 
-- **B.Sc. in Information and Communications Technology** (Software Engineering Focus) | Instituto Tecnológico de México, Apizaco Campus (2015 – 2020)
+- **Computer Software Engineering** | Instituto Tecnológico de Apizaco (Tecnológico Nacional de México) (2015 – 2020)
 
 
 ---
