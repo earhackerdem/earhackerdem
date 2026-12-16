@@ -90,7 +90,7 @@ _March 2021 – November 2022 · Remote_
 
 ## 🎓 Education
 
-- **Computer Software Engineering** | Instituto Tecnológico de Apizaco (Tecnológico Nacional de México) (2015 – 2020)
+- **Ingeniería en TICs (Information and Communication Technologies Engineering)** | Instituto Tecnológico de Apizaco (Tecnológico Nacional de México) (2015 – 2020)
 
 
 ---
