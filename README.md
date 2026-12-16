@@ -83,7 +83,7 @@ _March 2021 – November 2022 · Remote_
 | **OS** | Linux, Windows, MacOS, WSL2 |
 
 **Languages Spoken**:
-- English (B2 – Professional Working Proficiency)
+- English (Professional Working Proficiency)
 - Spanish (Native)
 
 ---
